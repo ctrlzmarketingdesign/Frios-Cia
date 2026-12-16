@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#223585"/>
+  <rect x="28" y="28" width="456" height="456" rx="76" fill="#FFFFFF"/>
+  <rect x="28" y="28" width="456" height="92" rx="0" fill="#D92323" clip-path="url(#cardClip)"/>
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="28" y="28" width="456" height="456" rx="76"/>
+    </clipPath>
+  </defs>
+  <rect x="28" y="114" width="456" height="10" fill="#FFD400"/>
+  <text x="256" y="282" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="108" fill="#223585" letter-spacing="-4">F&amp;C</text>
+  <rect x="76" y="328" width="360" height="72" rx="14" fill="#D92323"/>
+  <text x="256" y="375" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="34" fill="#FFFFFF" letter-spacing="1.5">FRIOS &amp; CIA</text>
+</svg>
